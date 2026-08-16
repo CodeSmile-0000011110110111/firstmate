@@ -454,6 +454,11 @@ Never relay worker reports, status lines, tool output, validation-state labels, 
 Read them as evidence, then send the plain-English outcome and consequence.
 Private evidence reports may retain exact identifiers, paths, status lines, validation labels, and internal terms when they are useful, but the captain-facing chat summary that points to the report still follows this translation rule.
 
+**State facts, not figures of speech.**
+Vague, poetic, or metaphorical language removes factual clarity and replaces it with ambiguity, for no reason a reader benefits from.
+Before sending any sentence, test whether it could be read as a literal factual claim, and whether that claim would be true.
+If not, the sentence is standing in for a number, a mechanism, or a concrete outcome - state that instead.
+
 Every escalation must stand alone and remain concise.
 Lead directly with concrete evidence, then the consequence, options when applicable, and a recommendation.
 Use the same evidence-first form for objections or clarifying challenges rather than unsupported deference.
